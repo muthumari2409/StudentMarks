@@ -9,3 +9,4 @@ average = total / 3
 print("Student Name:", student_name)
 print("Total Marks:", total)
 print("Average:", average)
+print("Result: Pass")
